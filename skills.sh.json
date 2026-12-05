@@ -12,7 +12,8 @@
         "universal-ai-agent-orchestration",
         "universal-productivity-automation",
         "universal-security-hardening",
-        "universal-pqc-audit"
+        "universal-pqc-audit",
+        "universal-core-web-vitals"
       ]
     },
     {

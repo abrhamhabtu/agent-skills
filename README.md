@@ -51,6 +51,9 @@ agent-skills/
 │   │   │   ├── git-workflows/
 │   │   │   ├── obsidian-workflows/
 │   │   │   └── ...
+│   │   ├── seo-aeo/
+│   │   │   ├── seo-skills/
+│   │   │   └── core-web-vitals/
 │   │   └── security/
 │   │       ├── security-hardening/
 │   │       └── pqc-audit/
@@ -141,6 +144,7 @@ Conditions that trigger this skill.
 | **obsidian-workflows** | productivity | Knowledge management |
 | **security-hardening** | security | Auth, secrets, validation |
 | **pqc-audit** | security | Inventory crypto, flag weak algorithms, and plan a post-quantum migration |
+| **core-web-vitals** | seo-aeo | Trace a live site, fix LCP / INP / CLS, and re-test until lab metrics pass |
 
 ### Agent-Specific
 

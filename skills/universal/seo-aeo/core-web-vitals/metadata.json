@@ -1,0 +1,10 @@
+{
+  "name": "universal-core-web-vitals",
+  "version": "1.0.0",
+  "description": "Trace a live site in Chrome, diagnose Core Web Vitals, apply small fixes, and re-test until lab metrics pass",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["seo", "performance", "core-web-vitals", "lcp", "inp", "cls", "chrome-devtools"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "seo-aeo"
+}

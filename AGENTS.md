@@ -23,6 +23,7 @@ Each skill folder contains:
 - **devops**: CI/CD, Docker, cloud, infra
 - **ai-agents**: Agent engineering, prompts, orchestration
 - **productivity**: Workflows, automation, tooling
+- **seo-aeo**: SEO, AEO, Core Web Vitals
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory
 
 ## Contributing
