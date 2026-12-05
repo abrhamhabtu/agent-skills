@@ -1,0 +1,23 @@
+{
+  "name": "a11y-debugging",
+  "version": "1.0.0",
+  "description": "Audit and fix accessibility issues with Chrome DevTools MCP (Lighthouse a11y, accessibility tree, keyboard, contrast, tap targets)",
+  "author": "ChromeDevTools",
+  "license": "Apache-2.0",
+  "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/main/skills/a11y-debugging",
+  "tags": [
+    "accessibility",
+    "a11y",
+    "chrome-devtools",
+    "lighthouse",
+    "frontend"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "frontend"
+}

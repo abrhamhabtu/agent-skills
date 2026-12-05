@@ -1,0 +1,24 @@
+{
+  "name": "universal-ai-image-video-prompting",
+  "version": "1.0.0",
+  "description": "Directed prompting for Nano Banana / Gemini image models and Veo 3.1, distilled from official Google Cloud guides",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+  "tags": [
+    "prompting",
+    "image",
+    "video",
+    "nano-banana",
+    "veo",
+    "gemini"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

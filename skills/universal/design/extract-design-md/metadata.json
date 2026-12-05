@@ -1,0 +1,22 @@
+{
+  "name": "extract-design-md",
+  "version": "1.0.0",
+  "description": "Extract a DESIGN.md design system from frontend source code or a live URL (Google Stitch skills)",
+  "author": "Google Labs (stitch-skills)",
+  "license": "Apache-2.0",
+  "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/extract-design-md",
+  "tags": [
+    "design",
+    "design-md",
+    "tokens",
+    "frontend"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

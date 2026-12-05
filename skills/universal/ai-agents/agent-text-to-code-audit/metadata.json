@@ -1,0 +1,24 @@
+{
+  "name": "universal-agent-text-to-code-audit",
+  "version": "1.0.0",
+  "description": "Audit agent-facing prose, encode rules as types/lints/tests, and prove with ablation evals what text to keep. Adapted from lauren (@poteto).",
+  "author": "lauren (@poteto)",
+  "license": "MIT",
+  "source": "https://x.com/poteto/status/2128595523787431957",
+  "related": "https://x.com/poteto/status/2128593148456898836",
+  "tags": [
+    "agents",
+    "evals",
+    "lint",
+    "documentation",
+    "context"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "ai-agents"
+}

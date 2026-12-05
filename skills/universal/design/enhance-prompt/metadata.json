@@ -1,0 +1,22 @@
+{
+  "name": "enhance-prompt",
+  "version": "1.0.0",
+  "description": "Turn a vague UI idea into a structured, Stitch-oriented prompt with design-system context",
+  "author": "Google Labs (stitch-skills)",
+  "license": "Apache-2.0",
+  "source": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt",
+  "tags": [
+    "design",
+    "prompting",
+    "stitch",
+    "ui"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

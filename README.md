@@ -34,6 +34,15 @@ agent-skills/
 │   ├── universal/          # Works with ANY agent
 │   │   ├── frontend/
 │   │   │   ├── frontend-design/
+│   │   │   ├── modern-web-guidance/
+│   │   │   ├── a11y-debugging/
+│   │   │   └── ...
+│   │   ├── design/
+│   │   │   ├── design-md/
+│   │   │   ├── gemini-frontend-design/
+│   │   │   ├── extract-design-md/
+│   │   │   ├── enhance-prompt/
+│   │   │   ├── ai-image-video-prompting/
 │   │   │   └── ...
 │   │   ├── backend/
 │   │   │   ├── api-design/
@@ -46,6 +55,7 @@ agent-skills/
 │   │   ├── ai-agents/
 │   │   │   ├── agent-orchestration/
 │   │   │   ├── voice-agent-integration/
+│   │   │   ├── agent-text-to-code-audit/
 │   │   │   └── ...
 │   │   ├── productivity/
 │   │   │   ├── git-workflows/
@@ -153,6 +163,14 @@ Conditions that trigger this skill.
 | **local-seo-launch-playbook** | seo-aeo | Phased local SEO and AEO checklist before, on, and after launch |
 | **borrowed-authority-seo** | seo-aeo | Draft off-site borrowed-authority content for the owner to post |
 | **aeo-site-implementation** | seo-aeo | On-site SEO and AEO (titles, schema, llms.txt) shipped as a pull request |
+| **design-md** | design | Write and lint a DESIGN.md visual-identity file for coding agents |
+| **gemini-frontend-design** | design | Polished, point-of-view web UI (vendored from Google Gemini demolab) |
+| **extract-design-md** | design | Extract a DESIGN.md from source code or a live URL (Stitch) |
+| **enhance-prompt** | design | Turn a vague UI idea into a structured Stitch-oriented prompt |
+| **ai-image-video-prompting** | design | Directed prompts for Nano Banana / Gemini image models and Veo |
+| **modern-web-guidance** | frontend | Retrieve Chrome modern web best practices before writing UI code |
+| **a11y-debugging** | frontend | Audit accessibility with Chrome DevTools MCP |
+| **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
 
 ### Agent-Specific
 

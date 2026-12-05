@@ -1,0 +1,23 @@
+{
+  "name": "gemini-frontend-design",
+  "version": "1.0.0",
+  "description": "Design and build polished websites and web apps with a clear visual point of view (Google Gemini demolab)",
+  "author": "Google Gemini",
+  "license": "Apache-2.0",
+  "source": "https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design",
+  "tags": [
+    "design",
+    "frontend",
+    "ui",
+    "typography",
+    "motion"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

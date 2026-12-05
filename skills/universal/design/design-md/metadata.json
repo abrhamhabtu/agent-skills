@@ -1,0 +1,22 @@
+{
+  "name": "universal-design-md",
+  "version": "1.0.0",
+  "description": "Write, lint, and apply a DESIGN.md visual-identity file using the Google Labs format specification",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/google-labs-code/design.md/blob/main/docs/spec.md",
+  "tags": [
+    "design",
+    "design-md",
+    "tokens",
+    "visual-identity"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

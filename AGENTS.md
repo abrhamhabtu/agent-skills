@@ -18,10 +18,11 @@ Each skill folder contains:
 
 ## Categories
 
-- **frontend**: React, Next.js, Tailwind, UI/UX
+- **design**: DESIGN.md, visual identity, UI prompting, image and video prompts
+- **frontend**: React, Next.js, Tailwind, UI/UX, modern web guidance, accessibility debugging
 - **backend**: APIs, databases, auth, serverless
 - **devops**: CI/CD, Docker, cloud, infra
-- **ai-agents**: Agent engineering, prompts, orchestration
+- **ai-agents**: Agent engineering, prompts, orchestration, agent-text-to-code audits
 - **productivity**: Workflows, automation, tooling
 - **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory

@@ -1,0 +1,24 @@
+{
+  "name": "modern-web-guidance",
+  "version": "1.0.0",
+  "description": "Search and retrieve Chrome's modern web best practices (HTML, CSS, client-side JS, accessibility, Core Web Vitals) before writing UI code",
+  "author": "Google Chrome",
+  "license": "Apache-2.0",
+  "source": "https://github.com/GoogleChrome/modern-web-guidance",
+  "tags": [
+    "frontend",
+    "html",
+    "css",
+    "javascript",
+    "accessibility",
+    "performance"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "frontend"
+}
