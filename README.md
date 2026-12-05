@@ -52,7 +52,8 @@ agent-skills/
 │   │   │   ├── obsidian-workflows/
 │   │   │   └── ...
 │   │   └── security/
-│   │       └── security-hardening/
+│   │       ├── security-hardening/
+│   │       └── pqc-audit/
 │   │
 │   ├── claude-code/        # Claude Code specific
 │   │   └── frontend/
@@ -139,6 +140,7 @@ Conditions that trigger this skill.
 | **git-workflows** | productivity | Branching, commits, PRs |
 | **obsidian-workflows** | productivity | Knowledge management |
 | **security-hardening** | security | Auth, secrets, validation |
+| **pqc-audit** | security | Inventory crypto, flag weak algorithms, and plan a post-quantum migration |
 
 ### Agent-Specific
 

@@ -23,7 +23,7 @@ Each skill folder contains:
 - **devops**: CI/CD, Docker, cloud, infra
 - **ai-agents**: Agent engineering, prompts, orchestration
 - **productivity**: Workflows, automation, tooling
-- **security**: Auth, secrets, audit patterns
+- **security**: Auth, secrets, audit patterns, post-quantum crypto inventory
 
 ## Contributing
 

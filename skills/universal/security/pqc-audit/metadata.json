@@ -1,0 +1,10 @@
+{
+  "name": "universal-pqc-audit",
+  "version": "1.0.0",
+  "description": "Audit a repository against the six post-quantum cryptography migration actions and produce a prioritized plan",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["security", "pqc", "post-quantum", "tls", "cryptography", "audit"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "security"
+}
