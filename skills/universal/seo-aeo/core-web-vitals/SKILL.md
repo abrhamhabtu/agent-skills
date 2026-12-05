@@ -22,6 +22,8 @@ Trace a live page in Chrome, record a baseline, diagnose real bottlenecks from t
 
 This skill sits next to the SEO pack in this repo. Use it for load speed, responsiveness, and layout stability. Use the SEO pack for titles, metadata, crawlability, and AEO.
 
+Related skills: [local-seo-launch-playbook](../local-seo-launch-playbook/SKILL.md) for launch-phase SEO and AEO, [aeo-site-implementation](../aeo-site-implementation/SKILL.md) for on-site titles, schema, and llms.txt, and [marketing-reel-to-plan](../marketing-reel-to-plan/SKILL.md) when a saved reel is about page speed.
+
 ## When to Use
 
 - The user wants Core Web Vitals, LCP, INP, CLS, or page speed improved

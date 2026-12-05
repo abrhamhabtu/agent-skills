@@ -1,0 +1,10 @@
+{
+  "name": "universal-local-seo-launch-playbook",
+  "version": "1.0.0",
+  "description": "Phased SEO and AEO checklist for a local service website, before launch, on launch day, and after launch",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["seo", "aeo", "local-seo", "launch", "google-business-profile"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "seo-aeo"
+}

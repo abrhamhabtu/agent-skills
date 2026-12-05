@@ -53,7 +53,11 @@ agent-skills/
 │   │   │   └── ...
 │   │   ├── seo-aeo/
 │   │   │   ├── seo-skills/
-│   │   │   └── core-web-vitals/
+│   │   │   ├── core-web-vitals/
+│   │   │   ├── marketing-reel-to-plan/
+│   │   │   ├── local-seo-launch-playbook/
+│   │   │   ├── borrowed-authority-seo/
+│   │   │   └── aeo-site-implementation/
 │   │   └── security/
 │   │       ├── security-hardening/
 │   │       └── pqc-audit/
@@ -145,6 +149,10 @@ Conditions that trigger this skill.
 | **security-hardening** | security | Auth, secrets, validation |
 | **pqc-audit** | security | Inventory crypto, flag weak algorithms, and plan a post-quantum migration |
 | **core-web-vitals** | seo-aeo | Trace a live site, fix LCP / INP / CLS, and re-test until lab metrics pass |
+| **marketing-reel-to-plan** | seo-aeo | Turn a marketing or SEO reel into gated notes and a playbook update |
+| **local-seo-launch-playbook** | seo-aeo | Phased local SEO and AEO checklist before, on, and after launch |
+| **borrowed-authority-seo** | seo-aeo | Draft off-site borrowed-authority content for the owner to post |
+| **aeo-site-implementation** | seo-aeo | On-site SEO and AEO (titles, schema, llms.txt) shipped as a pull request |
 
 ### Agent-Specific
 

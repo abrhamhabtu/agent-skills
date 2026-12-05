@@ -1,0 +1,10 @@
+{
+  "name": "universal-marketing-reel-to-plan",
+  "version": "1.0.0",
+  "description": "Turn a marketing or SEO reel or post into gated notes and an update to an existing playbook",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["seo", "aeo", "marketing", "reel", "playbook"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "seo-aeo"
+}

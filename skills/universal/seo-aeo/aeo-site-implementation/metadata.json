@@ -1,0 +1,10 @@
+{
+  "name": "universal-aeo-site-implementation",
+  "version": "1.0.0",
+  "description": "Implement on-site SEO and AEO (titles, schema, llms.txt, sitemap, robots, indexing switch) in a pull request",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["seo", "aeo", "schema", "llms.txt", "sitemap", "json-ld"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "seo-aeo"
+}

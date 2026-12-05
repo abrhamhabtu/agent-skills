@@ -1,0 +1,10 @@
+{
+  "name": "universal-borrowed-authority-seo",
+  "version": "1.0.0",
+  "description": "Draft off-site borrowed-authority SEO (LinkedIn articles, Gamma decks, Zenodo, Reddit) for the owner to approve and post",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "tags": ["seo", "aeo", "off-site", "linkedin", "reddit", "content"],
+  "agents": ["universal", "claude-code", "cursor", "hermes", "opencode"],
+  "category": "seo-aeo"
+}
