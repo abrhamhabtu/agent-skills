@@ -1,0 +1,23 @@
+{
+  "name": "universal-taste-skill",
+  "version": "1.0.0",
+  "description": "Install guide for Taste Skill (Leon Lin): art direction plus a browser check for company and marketing sites",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/Leonxlnx/taste-skill",
+  "upstream_author": "Leon Lin (@Leonxlnx)",
+  "tags": [
+    "design",
+    "art-direction",
+    "frontend",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

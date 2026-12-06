@@ -1,0 +1,23 @@
+{
+  "name": "impeccable",
+  "version": "4.13.1",
+  "description": "Design, redesign, critique, audit, polish, or animate frontend UI, with polish, critique, and audit commands (Paul Bakaus)",
+  "author": "Paul Bakaus (@pbakaus)",
+  "license": "Apache-2.0",
+  "source": "https://github.com/pbakaus/impeccable",
+  "tags": [
+    "design",
+    "critique",
+    "audit",
+    "polish",
+    "frontend"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

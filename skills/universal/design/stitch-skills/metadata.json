@@ -1,0 +1,23 @@
+{
+  "name": "universal-stitch-skills",
+  "version": "1.0.0",
+  "description": "Install guide for the Google Stitch skills pack, plus pointers to the extract-design-md and enhance-prompt copies already in this repo",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/google-labs-code/stitch-skills",
+  "upstream_author": "Google Labs / Stitch (@stitchbygoogle)",
+  "tags": [
+    "design",
+    "stitch",
+    "frontend",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

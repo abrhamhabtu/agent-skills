@@ -21,6 +21,11 @@ This skill is an original workflow guide. The format itself is specified by Goog
 - [extract-design-md](../extract-design-md/SKILL.md) to pull a DESIGN.md from existing source or a live URL
 - [enhance-prompt](../enhance-prompt/SKILL.md) to include DESIGN.md tokens in a UI generation prompt
 - [gemini-frontend-design](../gemini-frontend-design/SKILL.md) when building the interface itself
+- [impeccable](../impeccable/SKILL.md) for polish, critique, and audit commands
+- [taste-skill](../taste-skill/SKILL.md) for marketing-site art direction with a browser check
+- [emil-skills](../emil-skills/SKILL.md) for animation and UI review, including `learn-taste` writes into DESIGN.md
+- [interface-design](../interface-design/SKILL.md) for product UI systems with memory
+- [stitch-skills](../stitch-skills/SKILL.md) and [ui-skills](../ui-skills/SKILL.md) when you need those packs or registries
 - [a11y-debugging](../../frontend/a11y-debugging/SKILL.md) and [core-web-vitals](../../seo-aeo/core-web-vitals/SKILL.md) after the look is in place
 - [modern-web-guidance](../../frontend/modern-web-guidance/SKILL.md) for current HTML and CSS platform patterns
 

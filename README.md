@@ -43,6 +43,13 @@ agent-skills/
 │   │   │   ├── extract-design-md/
 │   │   │   ├── enhance-prompt/
 │   │   │   ├── ai-image-video-prompting/
+│   │   │   ├── impeccable/
+│   │   │   ├── taste-skill/
+│   │   │   ├── ui-ux-pro-max/
+│   │   │   ├── emil-skills/
+│   │   │   ├── stitch-skills/
+│   │   │   ├── ui-skills/
+│   │   │   ├── interface-design/
 │   │   │   └── ...
 │   │   ├── backend/
 │   │   │   ├── api-design/
@@ -168,9 +175,38 @@ Conditions that trigger this skill.
 | **extract-design-md** | design | Extract a DESIGN.md from source code or a live URL (Stitch) |
 | **enhance-prompt** | design | Turn a vague UI idea into a structured Stitch-oriented prompt |
 | **ai-image-video-prompting** | design | Directed prompts for Nano Banana / Gemini image models and Veo |
+| **impeccable** | design | Polish, critique, and audit commands (vendored from Paul Bakaus) |
+| **taste-skill** | design | Install guide for Taste Skill: art direction plus a browser check (Leon Lin) |
+| **ui-ux-pro-max** | design | Searchable UI/UX design rules for web, mobile, and desktop (already in the repo) |
+| **emil-skills** | design | Index for Emil Kowalski's animation and UI review pack |
+| **stitch-skills** | design | Install guide for the Google Stitch skills pack |
+| **ui-skills** | design | Install guide for Ibelick's design-engineer skill registry |
+| **interface-design** | design | Product UI with a saved system file (vendored from Damola Akinleye) |
 | **modern-web-guidance** | frontend | Retrieve Chrome modern web best practices before writing UI code |
 | **a11y-debugging** | frontend | Audit accessibility with Chrome DevTools MCP |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
+
+
+### Design skills tier list (curated by Chain)
+
+These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/achxvi/status/2129274613687320960) as skills that help agents avoid shipping the same AI-looking page. One-line blurbs below match the attached tier-list graphic.
+
+**S tier**
+
+1. **Impeccable** by Paul Bakaus (@pbakaus), "polish, critique and audit commands." Vendored (Apache-2.0) at [impeccable](skills/universal/design/impeccable/SKILL.md). Official installer: `npx impeccable install`.
+2. **Taste Skill** by Leon Lin (@Leonxlnx), "art direction plus a browser check." Wrapper (upstream is MIT, but the photo kit is large) at [taste-skill](skills/universal/design/taste-skill/SKILL.md). Official install: `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`.
+
+**A tier**
+
+3. **UI UX Pro Max**, "design rules for any platform." Already in the repo (MIT) at [ui-ux-pro-max](skills/universal/design/ui-ux-pro-max/SKILL.md).
+4. **frontend-design** by Anthropic (@AnthropicAI), "official, skips the templated look." Already vendored with Anthropic's skills pack (skill folder LICENSE.txt is Apache-2.0) at [frontend-design](skills/universal/ai-agents/anthropics-skills/skills/frontend-design/SKILL.md).
+5. **Emil's Skills** by Emil Kowalski (@emilkowalski), "animation and UI reviews." Vendored pack (MIT) at [emil-skills](skills/universal/design/emil-skills/SKILL.md). Official install: `npx skills@latest add emilkowalski/skills`.
+
+**B tier**
+
+6. **Stitch Skills** from Google Labs / Stitch (@stitchbygoogle), "skills for the Stitch MCP server." [extract-design-md](skills/universal/design/extract-design-md/SKILL.md) and [enhance-prompt](skills/universal/design/enhance-prompt/SKILL.md) were already vendored (Apache-2.0). Pack wrapper for the rest: [stitch-skills](skills/universal/design/stitch-skills/SKILL.md). Official install: `npx skills add google-labs-code/stitch-skills --skill '*'`.
+7. **UI Skills** by Julien Thibeaut (@Ibelick), "a registry of design engineer skills." Wrapper (the upstream repo is a registry site) at [ui-skills](skills/universal/design/ui-skills/SKILL.md). CLI: `npx ui-skills start`.
+8. **Interface Design** by Damola Akinleye (@Dammyjay93), "consistent UI with memory." Vendored (MIT) at [interface-design](skills/universal/design/interface-design/SKILL.md). Official install: `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design`.
 
 ### Agent-Specific
 

@@ -1,0 +1,22 @@
+{
+  "name": "interface-design",
+  "version": "1.0.0",
+  "description": "Craft-first product UI with a saved system file for consistency across sessions (Damola Akinleye)",
+  "author": "Damola Akinleye (@Dammyjay93)",
+  "license": "MIT",
+  "source": "https://github.com/Dammyjay93/interface-design",
+  "tags": [
+    "design",
+    "product-ui",
+    "design-system",
+    "frontend"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

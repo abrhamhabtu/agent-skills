@@ -1,0 +1,22 @@
+{
+  "name": "emil-skills",
+  "version": "1.0.0",
+  "description": "Index for Emil Kowalski's animation and UI review skill pack",
+  "author": "Emil Kowalski (@emilkowalski)",
+  "license": "MIT",
+  "source": "https://github.com/emilkowalski/skills",
+  "tags": [
+    "design",
+    "animation",
+    "ui-review",
+    "frontend"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

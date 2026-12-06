@@ -1,0 +1,23 @@
+{
+  "name": "universal-ui-skills",
+  "version": "1.0.0",
+  "description": "Install guide for Ibelick's UI Skills registry of design-engineer skills",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/ui-skills",
+  "upstream_author": "Julien Thibeaut (@Ibelick)",
+  "tags": [
+    "design",
+    "registry",
+    "frontend",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}
