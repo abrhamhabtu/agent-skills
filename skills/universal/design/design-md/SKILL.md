@@ -26,6 +26,7 @@ This skill is an original workflow guide. The format itself is specified by Goog
 - [emil-skills](../emil-skills/SKILL.md) for animation and UI review, including `learn-taste` writes into DESIGN.md
 - [interface-design](../interface-design/SKILL.md) for product UI systems with memory
 - [stitch-skills](../stitch-skills/SKILL.md) and [ui-skills](../ui-skills/SKILL.md) when you need those packs or registries
+- [scrolltide-ai-studio](../scrolltide-ai-studio/SKILL.md) for official Scrolltide scroll-driven site builds
 - [a11y-debugging](../../frontend/a11y-debugging/SKILL.md) and [core-web-vitals](../../seo-aeo/core-web-vitals/SKILL.md) after the look is in place
 - [modern-web-guidance](../../frontend/modern-web-guidance/SKILL.md) for current HTML and CSS platform patterns
 

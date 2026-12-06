@@ -1,0 +1,25 @@
+{
+  "name": "universal-scrolltide-ai-studio",
+  "version": "1.0.0",
+  "description": "Install guide for Scrolltide AI Studio, a scroll-driven website skill from Scrolltide / Aman Singh",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/scrolltide/ai-studio-skill",
+  "source_post": "https://x.com/amananimates/status/2129276823523754302",
+  "upstream_author": "Scrolltide / Aman Singh (@amananimates)",
+  "tags": [
+    "design",
+    "scroll",
+    "scrollytelling",
+    "frontend",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

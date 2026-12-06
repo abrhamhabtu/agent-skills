@@ -50,6 +50,7 @@ agent-skills/
 │   │   │   ├── stitch-skills/
 │   │   │   ├── ui-skills/
 │   │   │   ├── interface-design/
+│   │   │   ├── scrolltide-ai-studio/
 │   │   │   └── ...
 │   │   ├── backend/
 │   │   │   ├── api-design/
@@ -182,6 +183,7 @@ Conditions that trigger this skill.
 | **stitch-skills** | design | Install guide for the Google Stitch skills pack |
 | **ui-skills** | design | Install guide for Ibelick's design-engineer skill registry |
 | **interface-design** | design | Product UI with a saved system file (vendored from Damola Akinleye) |
+| **scrolltide-ai-studio** | design | Install guide for Scrolltide AI Studio (scroll-driven sites) by Scrolltide / Aman Singh (@amananimates). Source: [X post](https://x.com/amananimates/status/2129276823523754302) |
 | **modern-web-guidance** | frontend | Retrieve Chrome modern web best practices before writing UI code |
 | **a11y-debugging** | frontend | Audit accessibility with Chrome DevTools MCP |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
