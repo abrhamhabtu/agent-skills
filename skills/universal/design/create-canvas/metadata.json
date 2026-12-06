@@ -1,0 +1,25 @@
+{
+  "name": "create-canvas",
+  "version": "1.0.0",
+  "description": "Build a freeform canvas to explore, compare, and iterate on ideas",
+  "author": "Julien Thibeaut (@Ibelick)",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/skills/tree/main/skills/create-canvas",
+  "source_post": "https://x.com/Ibelick/status/2128766346716500384",
+  "sources": [
+    "https://x.com/Ibelick/status/2128766346716500384",
+    "https://x.com/Ibelick/status/2128777911800889840"
+  ],
+  "tags": [
+    "design",
+    "canvas"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

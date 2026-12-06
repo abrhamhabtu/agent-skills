@@ -1,0 +1,26 @@
+{
+  "name": "baseline-ui",
+  "version": "1.0.0",
+  "description": "Fast cleanup of spacing, hierarchy, typography, and small layout issues",
+  "author": "Julien Thibeaut (@Ibelick)",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/skills/tree/main/skills/baseline-ui",
+  "source_post": "https://x.com/Ibelick/status/2128766346716500384",
+  "sources": [
+    "https://x.com/Ibelick/status/2128766346716500384",
+    "https://x.com/Ibelick/status/2128777911800889840"
+  ],
+  "tags": [
+    "design",
+    "frontend",
+    "polish"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

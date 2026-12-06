@@ -28,6 +28,7 @@ This skill is an original workflow guide. The format itself is specified by Goog
 - [stitch-skills](../stitch-skills/SKILL.md) and [ui-skills](../ui-skills/SKILL.md) when you need those packs or registries
 - [scrolltide-ai-studio](../scrolltide-ai-studio/SKILL.md) for official Scrolltide scroll-driven site builds
 - [awesome-design-md](../awesome-design-md/SKILL.md) for a collection of brand DESIGN.md files
+- [create-design-md](../create-design-md/SKILL.md) and [extract-taste](../extract-taste/SKILL.md) from Ibelick's skill pack
 - [hallmark](../hallmark/SKILL.md) and [unslop](../unslop/SKILL.md) when building or cleaning up UI
 - [a11y-debugging](../../frontend/a11y-debugging/SKILL.md) and [core-web-vitals](../../seo-aeo/core-web-vitals/SKILL.md) after the look is in place
 - [modern-web-guidance](../../frontend/modern-web-guidance/SKILL.md) for current HTML and CSS platform patterns

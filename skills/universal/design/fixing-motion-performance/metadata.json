@@ -1,0 +1,26 @@
+{
+  "name": "fixing-motion-performance",
+  "version": "1.0.0",
+  "description": "Diagnose and fix animation jank, layout thrashing, and scroll-linked motion issues",
+  "author": "Julien Thibeaut (@Ibelick)",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/skills/tree/main/skills/fixing-motion-performance",
+  "source_post": "https://x.com/Ibelick/status/2128766346716500384",
+  "sources": [
+    "https://x.com/Ibelick/status/2128766346716500384",
+    "https://x.com/Ibelick/status/2128777911800889840"
+  ],
+  "tags": [
+    "design",
+    "animation",
+    "performance"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

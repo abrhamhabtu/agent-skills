@@ -1,0 +1,26 @@
+{
+  "name": "component-canvas",
+  "version": "1.0.0",
+  "description": "Explore live UI components and their variants in a pan-and-zoom canvas",
+  "author": "Julien Thibeaut (@Ibelick)",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/skills/tree/main/skills/component-canvas",
+  "source_post": "https://x.com/Ibelick/status/2128766346716500384",
+  "sources": [
+    "https://x.com/Ibelick/status/2128766346716500384",
+    "https://x.com/Ibelick/status/2128777911800889840"
+  ],
+  "tags": [
+    "design",
+    "canvas",
+    "components"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

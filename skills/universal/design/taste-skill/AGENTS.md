@@ -11,3 +11,5 @@ Included from a design-skills tier list curated by Chain (@achxvi): https://x.co
 Related: [impeccable](../impeccable/SKILL.md), [design-md](../design-md/SKILL.md), [gemini-frontend-design](../gemini-frontend-design/SKILL.md).
 
 Also listed in 0xMarioNawfal's UI/UX repo list (@RoundtableSpace): [https://x.com/RoundtableSpace/status/2129240630446772710](https://x.com/RoundtableSpace/status/2129240630446772710)
+
+Related (more): [extract-taste](../extract-taste/SKILL.md), [ui-skills](../ui-skills/SKILL.md), [create-design-md](../create-design-md/SKILL.md).

@@ -1,0 +1,26 @@
+{
+  "name": "fixing-metadata",
+  "version": "1.0.0",
+  "description": "Audit and fix page titles, meta descriptions, Open Graph tags, and social share cards",
+  "author": "Julien Thibeaut (@Ibelick)",
+  "license": "MIT",
+  "source": "https://github.com/ibelick/skills/tree/main/skills/fixing-metadata",
+  "source_post": "https://x.com/Ibelick/status/2128766346716500384",
+  "sources": [
+    "https://x.com/Ibelick/status/2128766346716500384",
+    "https://x.com/Ibelick/status/2128777911800889840"
+  ],
+  "tags": [
+    "seo",
+    "metadata",
+    "open-graph"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "seo-aeo"
+}

@@ -17,3 +17,5 @@ Use when writing or applying a DESIGN.md visual-identity file.
 - Copying Google's or the example file's colors onto an unrelated product
 
 Related: [impeccable](../impeccable/SKILL.md), [taste-skill](../taste-skill/SKILL.md), [emil-skills](../emil-skills/SKILL.md), [interface-design](../interface-design/SKILL.md), [gemini-frontend-design](../gemini-frontend-design/SKILL.md).
+
+Related (more): [extract-taste](../extract-taste/SKILL.md), [create-design-md](../create-design-md/SKILL.md), [extract-design-md](../extract-design-md/SKILL.md), [ui-skills](../ui-skills/SKILL.md).

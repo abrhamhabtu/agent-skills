@@ -52,7 +52,9 @@ Distilled UI lessons: [ui-skills.com/playbook](https://www.ui-skills.com/playboo
 - [interface-design](../interface-design/SKILL.md)
 - [gemini-frontend-design](../gemini-frontend-design/SKILL.md)
 - [a11y-debugging](../../frontend/a11y-debugging/SKILL.md)
+- [extract-taste](../extract-taste/SKILL.md), [create-design-md](../create-design-md/SKILL.md), and [ui-skills-root](../ui-skills-root/SKILL.md) from the ibelick/skills pack
+- [design-md](../design-md/SKILL.md) and [extract-design-md](../extract-design-md/SKILL.md)
 
 ## Credit
 
-Created by Julien Thibeaut (@Ibelick). Included from a design-skills tier list curated by Chain (@achxvi): https://x.com/achxvi/status/2129274613687320960
+Created by Julien Thibeaut (@Ibelick). Included from a design-skills tier list curated by Chain (@achxvi): https://x.com/achxvi/status/2129274613687320960. Abe also sent [extract-taste](https://x.com/Ibelick/status/2128766346716500384) and the [ibelick/skills pack](https://x.com/Ibelick/status/2128777911800889840).

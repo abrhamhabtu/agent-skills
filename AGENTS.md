@@ -18,13 +18,13 @@ Each skill folder contains:
 
 ## Categories
 
-- **design**: DESIGN.md, visual identity, UI prompting, image and video prompts, critique and polish, animation review, Stitch, design-engineer registries, scroll-driven sites, theme editors, and design-tool guides
-- **frontend**: React, Next.js, Tailwind, UI/UX, modern web guidance, accessibility debugging
+- **design**: DESIGN.md, visual identity, UI prompting, image and video prompts, critique and polish, animation review, Stitch, design-engineer registries, scroll-driven sites, theme editors, design-tool guides, and Ibelick taste and canvas skills
+- **frontend**: React, Next.js, Tailwind, UI/UX, modern web guidance, accessibility debugging and fixes
 - **backend**: APIs, databases, auth, serverless
 - **devops**: CI/CD, Docker, cloud, infra
 - **ai-agents**: Agent engineering, prompts, orchestration, agent-text-to-code audits
 - **productivity**: Workflows, automation, tooling
-- **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content
+- **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content, page metadata
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory
 
 ## Contributing

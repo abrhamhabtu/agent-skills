@@ -36,6 +36,7 @@ agent-skills/
 │   │   │   ├── frontend-design/
 │   │   │   ├── modern-web-guidance/
 │   │   │   ├── a11y-debugging/
+│   │   │   ├── fixing-accessibility/
 │   │   │   └── ...
 │   │   ├── design/
 │   │   │   ├── design-md/
@@ -58,6 +59,18 @@ agent-skills/
 │   │   │   ├── penpot/
 │   │   │   ├── tweakcn/
 │   │   │   ├── m3e-canvas/
+│   │   │   ├── extract-taste/
+│   │   │   ├── baseline-ui/
+│   │   │   ├── improve-ui/
+│   │   │   ├── create-design-md/
+│   │   │   ├── create-canvas/
+│   │   │   ├── component-canvas/
+│   │   │   ├── device-frames/
+│   │   │   ├── filming-software/
+│   │   │   ├── photographing-software/
+│   │   │   ├── session-reels/
+│   │   │   ├── ui-skills-root/
+│   │   │   ├── fixing-motion-performance/
 │   │   │   └── ...
 │   │   ├── backend/
 │   │   │   ├── api-design/
@@ -82,7 +95,8 @@ agent-skills/
 │   │   │   ├── marketing-reel-to-plan/
 │   │   │   ├── local-seo-launch-playbook/
 │   │   │   ├── borrowed-authority-seo/
-│   │   │   └── aeo-site-implementation/
+│   │   │   ├── aeo-site-implementation/
+│   │   │   └── fixing-metadata/
 │   │   └── security/
 │   │       ├── security-hardening/
 │   │       └── pqc-audit/
@@ -177,6 +191,7 @@ Conditions that trigger this skill.
 | **local-seo-launch-playbook** | seo-aeo | Phased local SEO and AEO checklist before, on, and after launch |
 | **borrowed-authority-seo** | seo-aeo | Draft off-site borrowed-authority content for the owner to post |
 | **aeo-site-implementation** | seo-aeo | On-site SEO and AEO (titles, schema, llms.txt) shipped as a pull request |
+| **fixing-metadata** | seo-aeo | Audit and fix page titles, social previews, and share cards (Ibelick, vendored) |
 | **UI/UX skills** | design / frontend | Listed in the [UI/UX Skills](#uiux-skills) section below, each in its own folder |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
 
@@ -191,12 +206,13 @@ Conditions that trigger this skill.
 
 ## UI/UX Skills
 
-Design and frontend skills in this repo, each in its own folder. They were not merged into one skill. Existing folders were left in place so older links keep working. Several came from lists Abe sent, including [10 UI/UX GitHub repos](https://x.com/RoundtableSpace/status/2129240630446772710) by 0xMarioNawfal (@RoundtableSpace) and a [design skills tier list](https://x.com/achxvi/status/2129274613687320960) curated by Chain (@achxvi).
+Design and frontend skills in this repo, each in its own folder. They were not merged into one skill. Existing folders were left in place so older links keep working. Several came from lists Abe sent, including [10 UI/UX GitHub repos](https://x.com/RoundtableSpace/status/2129240630446772710) by 0xMarioNawfal (@RoundtableSpace) and a [design skills tier list](https://x.com/achxvi/status/2129274613687320960) curated by Chain (@achxvi). Julien Thibeaut (@Ibelick) also shared [extract-taste](https://x.com/Ibelick/status/2128766346716500384) and the [ibelick/skills pack](https://x.com/Ibelick/status/2128777911800889840).
 
 ### Full design skills
 
 - **[hallmark](skills/universal/design/hallmark/SKILL.md)** by Hassan El Mghari (@Nutlope). Anti-AI-slop skill for new sites and pages (vendored, MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `npx skills add nutlope/hallmark -g`.
 - **[taste-skill](skills/universal/design/taste-skill/SKILL.md)** by Leon Lin (@Leonxlnx). Art direction plus a browser check (wrapper; upstream MIT, photo kit is large). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`.
+- **[extract-taste](skills/universal/design/extract-taste/SKILL.md)** by Julien Thibeaut (@Ibelick). Recreates a visual reference's design language on a canvas: typography, components, layouts, motion (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840). Pack install: `npx skills add ibelick/skills`.
 - **[ui-ux-pro-max](skills/universal/design/ui-ux-pro-max/SKILL.md)** by nextlevelbuilder. Searchable UI/UX design rules for web, mobile, and desktop (already in the repo, MIT). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960).
 - **[huashu-design](skills/universal/design/huashu-design/SKILL.md)** by 花叔 (Hua Shu, @alchaincyf). HTML-native prototypes, slides, motion, and critique (wrapper; upstream MIT, style assets are large). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `npx skills add alchaincyf/huashu-design`.
 - **[gemini-frontend-design](skills/universal/design/gemini-frontend-design/SKILL.md)**. Polished, point-of-view web UI (vendored from Google Gemini demolab, Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
@@ -212,18 +228,31 @@ Design and frontend skills in this repo, each in its own folder. They were not m
 - **[impeccable](skills/universal/design/impeccable/SKILL.md)** by Paul Bakaus (@pbakaus). Polish, critique, and audit commands (vendored, Apache-2.0). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx impeccable install`.
 - **[unslop](skills/universal/design/unslop/SKILL.md)** by Damir Sokolovsky (@heydamir). Turns vibecoded, AI-looking UI into a designed interface (vendored, CC BY 4.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `claude plugin install unslop --marketplace heydamir/unslop`.
 - **[a11y-debugging](skills/universal/frontend/a11y-debugging/SKILL.md)**. Audit accessibility with Chrome DevTools MCP (vendored). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[baseline-ui](skills/universal/design/baseline-ui/SKILL.md)** by Julien Thibeaut (@Ibelick). Fast cleanup of spacing, hierarchy, typography, and layout (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[improve-ui](skills/universal/design/improve-ui/SKILL.md)** by Julien Thibeaut (@Ibelick). Audit a product surface and write plans for verified UI issues (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[fixing-accessibility](skills/universal/frontend/fixing-accessibility/SKILL.md)** by Julien Thibeaut (@Ibelick). Audit and fix accessibility issues in interfaces (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[fixing-motion-performance](skills/universal/design/fixing-motion-performance/SKILL.md)** by Julien Thibeaut (@Ibelick). Diagnose and fix animation jank (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[fixing-metadata](skills/universal/seo-aeo/fixing-metadata/SKILL.md)** by Julien Thibeaut (@Ibelick). Fix page metadata, search previews, and social share cards (vendored, MIT; lives under seo-aeo). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
 
 ### DESIGN.md and design systems
 
 - **[design-md](skills/universal/design/design-md/SKILL.md)**. Write and lint a DESIGN.md visual-identity file. Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
 - **[extract-design-md](skills/universal/design/extract-design-md/SKILL.md)**. Extract a DESIGN.md from source or a live URL (Stitch, Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[create-design-md](skills/universal/design/create-design-md/SKILL.md)** by Julien Thibeaut (@Ibelick). Document an existing product's design tokens in DESIGN.md (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
 - **[enhance-prompt](skills/universal/design/enhance-prompt/SKILL.md)**. Turn a vague UI idea into a structured Stitch-oriented prompt (Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
 - **[awesome-design-md](skills/universal/design/awesome-design-md/SKILL.md)** by VoltAgent. Collection of brand DESIGN.md files (wrapper; upstream MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Copy one DESIGN.md from the [collection](https://github.com/VoltAgent/awesome-design-md) into a project.
 - **[stitch-skills](skills/universal/design/stitch-skills/SKILL.md)** from Google Labs / Stitch (@stitchbygoogle). Pack guide for the Stitch MCP skills. Source: [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx skills add google-labs-code/stitch-skills --skill '*'`.
 
 ### Inspiration, collections, and tools
 
-- **[ui-skills](skills/universal/design/ui-skills/SKILL.md)** by Julien Thibeaut (@Ibelick). Registry of design-engineer skills (wrapper). Source: [Chain list](https://x.com/achxvi/status/2129274613687320960). CLI: `npx ui-skills start`.
+- **[ui-skills](skills/universal/design/ui-skills/SKILL.md)** by Julien Thibeaut (@Ibelick). Registry of design-engineer skills (wrapper). Sources: [Chain list](https://x.com/achxvi/status/2129274613687320960), [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840). CLI: `npx ui-skills start`.
+- **[ui-skills-root](skills/universal/design/ui-skills-root/SKILL.md)** by Julien Thibeaut (@Ibelick). Pick the smallest useful set of UI Skills for a task (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[create-canvas](skills/universal/design/create-canvas/SKILL.md)** by Julien Thibeaut (@Ibelick). Build a freeform canvas to explore and compare ideas (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[component-canvas](skills/universal/design/component-canvas/SKILL.md)** by Julien Thibeaut (@Ibelick). Explore live UI components and variants on a pan-and-zoom canvas (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[device-frames](skills/universal/design/device-frames/SKILL.md)** by Julien Thibeaut (@Ibelick). Frame screenshots, videos, and live mockups in device hardware (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[filming-software](skills/universal/design/filming-software/SKILL.md)** by Julien Thibeaut (@Ibelick). Make product films of software with camera moves and frame-by-frame rendering (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[photographing-software](skills/universal/design/photographing-software/SKILL.md)** by Julien Thibeaut (@Ibelick). Make photographic images of software on realistic device screens (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
+- **[session-reels](skills/universal/design/session-reels/SKILL.md)** by Julien Thibeaut (@Ibelick). Turn past coding-agent sessions into a swipeable feed of short reels (vendored, MIT). Sources: [extract-taste post](https://x.com/Ibelick/status/2128766346716500384), [ibelick/skills post](https://x.com/Ibelick/status/2128777911800889840).
 - **[tweakcn](skills/universal/design/tweakcn/SKILL.md)** by Sahaj Jain (@jnsahaj). Visual theme editor for Tailwind and shadcn/ui (wrapper; upstream Apache-2.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Use [tweakcn.com](https://tweakcn.com).
 - **[m3e-canvas](skills/universal/design/m3e-canvas/SKILL.md)** by inori (@lnkiai). Browser sketchpad for Material 3 Expressive screens, with prompt export and MCP (wrapper; upstream MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). App: [lnkiai.github.io/m3e-canvas](https://lnkiai.github.io/m3e-canvas/). MCP: `npx -y m3e-canvas@latest setup`.
 - **[penpot](skills/universal/design/penpot/SKILL.md)** by Penpot. Open-source design platform (wrapper; upstream MPL-2.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Hosted app: [design.penpot.app](https://design.penpot.app). MCP: [help.penpot.app/mcp](https://help.penpot.app/mcp/).
