@@ -26,3 +26,5 @@ npx impeccable detect --list-rules
 Included from a design-skills tier list curated by Chain (@achxvi): https://x.com/achxvi/status/2129274613687320960
 
 Related: [design-md](../design-md/SKILL.md), [gemini-frontend-design](../gemini-frontend-design/SKILL.md), [taste-skill](../taste-skill/SKILL.md), [emil-skills](../emil-skills/SKILL.md), [interface-design](../interface-design/SKILL.md), [ui-ux-pro-max](../ui-ux-pro-max/SKILL.md).
+
+Also listed in 0xMarioNawfal's UI/UX repo list (@RoundtableSpace): [https://x.com/RoundtableSpace/status/2129240630446772710](https://x.com/RoundtableSpace/status/2129240630446772710)

@@ -1,0 +1,24 @@
+{
+  "name": "universal-awesome-design-md",
+  "version": "1.0.0",
+  "description": "Install guide for VoltAgent's Awesome DESIGN.md collection of brand design systems",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/VoltAgent/awesome-design-md",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "upstream_author": "VoltAgent",
+  "tags": [
+    "design",
+    "design-md",
+    "collection",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

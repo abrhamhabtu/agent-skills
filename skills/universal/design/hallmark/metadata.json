@@ -1,0 +1,22 @@
+{
+  "name": "hallmark",
+  "version": "2.0.0",
+  "description": "Anti-AI-slop design skill for new websites and pages (Hassan El Mghari / Hallmark)",
+  "author": "Hassan El Mghari (@Nutlope)",
+  "license": "MIT",
+  "source": "https://github.com/Nutlope/hallmark",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "tags": [
+    "design",
+    "frontend",
+    "anti-slop"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

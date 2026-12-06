@@ -51,6 +51,13 @@ agent-skills/
 │   │   │   ├── ui-skills/
 │   │   │   ├── interface-design/
 │   │   │   ├── scrolltide-ai-studio/
+│   │   │   ├── hallmark/
+│   │   │   ├── unslop/
+│   │   │   ├── awesome-design-md/
+│   │   │   ├── huashu-design/
+│   │   │   ├── penpot/
+│   │   │   ├── tweakcn/
+│   │   │   ├── m3e-canvas/
 │   │   │   └── ...
 │   │   ├── backend/
 │   │   │   ├── api-design/
@@ -155,7 +162,6 @@ Conditions that trigger this skill.
 
 | Skill | Category | Description |
 |-------|----------|-------------|
-| **frontend-design** | frontend | Production-grade UI/UX patterns |
 | **api-design** | backend | REST/GraphQL API best practices |
 | **supabase-patterns** | backend | Auth, RLS, edge functions |
 | **docker-workflows** | devops | Containerization patterns |
@@ -171,27 +177,68 @@ Conditions that trigger this skill.
 | **local-seo-launch-playbook** | seo-aeo | Phased local SEO and AEO checklist before, on, and after launch |
 | **borrowed-authority-seo** | seo-aeo | Draft off-site borrowed-authority content for the owner to post |
 | **aeo-site-implementation** | seo-aeo | On-site SEO and AEO (titles, schema, llms.txt) shipped as a pull request |
-| **design-md** | design | Write and lint a DESIGN.md visual-identity file for coding agents |
-| **gemini-frontend-design** | design | Polished, point-of-view web UI (vendored from Google Gemini demolab) |
-| **extract-design-md** | design | Extract a DESIGN.md from source code or a live URL (Stitch) |
-| **enhance-prompt** | design | Turn a vague UI idea into a structured Stitch-oriented prompt |
-| **ai-image-video-prompting** | design | Directed prompts for Nano Banana / Gemini image models and Veo |
-| **impeccable** | design | Polish, critique, and audit commands (vendored from Paul Bakaus) |
-| **taste-skill** | design | Install guide for Taste Skill: art direction plus a browser check (Leon Lin) |
-| **ui-ux-pro-max** | design | Searchable UI/UX design rules for web, mobile, and desktop (already in the repo) |
-| **emil-skills** | design | Index for Emil Kowalski's animation and UI review pack |
-| **stitch-skills** | design | Install guide for the Google Stitch skills pack |
-| **ui-skills** | design | Install guide for Ibelick's design-engineer skill registry |
-| **interface-design** | design | Product UI with a saved system file (vendored from Damola Akinleye) |
-| **scrolltide-ai-studio** | design | Install guide for Scrolltide AI Studio (scroll-driven sites) by Scrolltide / Aman Singh (@amananimates). Source: [X post](https://x.com/amananimates/status/2129276823523754302) |
-| **modern-web-guidance** | frontend | Retrieve Chrome modern web best practices before writing UI code |
-| **a11y-debugging** | frontend | Audit accessibility with Chrome DevTools MCP |
+| **UI/UX skills** | design / frontend | Listed in the [UI/UX Skills](#uiux-skills) section below, each in its own folder |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
 
+### Agent-Specific
+
+| Skill | Agent | Description |
+|-------|-------|-------------|
+| **claude-frontend-design** | Claude Code | Claude-specific design rules |
+| **cursor-frontend-design** | Cursor | Cursor-specific design rules |
+| **hermes-voice-bridge** | Hermes | ElevenLabs → Hermes bridge |
+| **opencode-frontend-design** | OpenCode | OpenCode-specific design rules |
+
+## UI/UX Skills
+
+Design and frontend skills in this repo, each in its own folder. They were not merged into one skill. Existing folders were left in place so older links keep working. Several came from lists Abe sent, including [10 UI/UX GitHub repos](https://x.com/RoundtableSpace/status/2129240630446772710) by 0xMarioNawfal (@RoundtableSpace) and a [design skills tier list](https://x.com/achxvi/status/2129274613687320960) curated by Chain (@achxvi).
+
+### Full design skills
+
+- **[hallmark](skills/universal/design/hallmark/SKILL.md)** by Hassan El Mghari (@Nutlope). Anti-AI-slop skill for new sites and pages (vendored, MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `npx skills add nutlope/hallmark -g`.
+- **[taste-skill](skills/universal/design/taste-skill/SKILL.md)** by Leon Lin (@Leonxlnx). Art direction plus a browser check (wrapper; upstream MIT, photo kit is large). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"`.
+- **[ui-ux-pro-max](skills/universal/design/ui-ux-pro-max/SKILL.md)** by nextlevelbuilder. Searchable UI/UX design rules for web, mobile, and desktop (already in the repo, MIT). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960).
+- **[huashu-design](skills/universal/design/huashu-design/SKILL.md)** by 花叔 (Hua Shu, @alchaincyf). HTML-native prototypes, slides, motion, and critique (wrapper; upstream MIT, style assets are large). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `npx skills add alchaincyf/huashu-design`.
+- **[gemini-frontend-design](skills/universal/design/gemini-frontend-design/SKILL.md)**. Polished, point-of-view web UI (vendored from Google Gemini demolab, Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[interface-design](skills/universal/design/interface-design/SKILL.md)** by Damola Akinleye (@Dammyjay93). Product UI with a saved system file (vendored, MIT). Source: [Chain list](https://x.com/achxvi/status/2129274613687320960).
+- **[emil-skills](skills/universal/design/emil-skills/SKILL.md)** by Emil Kowalski (@emilkowalski). Animation and UI review pack (vendored, MIT). Source: [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx skills@latest add emilkowalski/skills`.
+- **[scrolltide-ai-studio](skills/universal/design/scrolltide-ai-studio/SKILL.md)** by Scrolltide / Aman Singh (@amananimates). Scroll-driven sites (wrapper). Source: [X post](https://x.com/amananimates/status/2129276823523754302).
+- **[frontend-design](skills/universal/frontend/frontend-design/SKILL.md)**. First-party production-grade frontend guidelines for any agent.
+- **[frontend-ui-engineering](skills/universal/frontend/frontend-ui-engineering/SKILL.md)**. First-party production-quality UI engineering skill.
+- **[Anthropic frontend-design](skills/universal/ai-agents/anthropics-skills/skills/frontend-design/SKILL.md)** by Anthropic. Official skill for skipping the templated look (already in the Anthropic pack; skill folder LICENSE.txt is Apache-2.0). Source: [Chain list](https://x.com/achxvi/status/2129274613687320960).
+
+### Review and audit
+
+- **[impeccable](skills/universal/design/impeccable/SKILL.md)** by Paul Bakaus (@pbakaus). Polish, critique, and audit commands (vendored, Apache-2.0). Sources: [Roundtable list](https://x.com/RoundtableSpace/status/2129240630446772710), [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx impeccable install`.
+- **[unslop](skills/universal/design/unslop/SKILL.md)** by Damir Sokolovsky (@heydamir). Turns vibecoded, AI-looking UI into a designed interface (vendored, CC BY 4.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Official install: `claude plugin install unslop --marketplace heydamir/unslop`.
+- **[a11y-debugging](skills/universal/frontend/a11y-debugging/SKILL.md)**. Audit accessibility with Chrome DevTools MCP (vendored). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+
+### DESIGN.md and design systems
+
+- **[design-md](skills/universal/design/design-md/SKILL.md)**. Write and lint a DESIGN.md visual-identity file. Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[extract-design-md](skills/universal/design/extract-design-md/SKILL.md)**. Extract a DESIGN.md from source or a live URL (Stitch, Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[enhance-prompt](skills/universal/design/enhance-prompt/SKILL.md)**. Turn a vague UI idea into a structured Stitch-oriented prompt (Apache-2.0). Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[awesome-design-md](skills/universal/design/awesome-design-md/SKILL.md)** by VoltAgent. Collection of brand DESIGN.md files (wrapper; upstream MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Copy one DESIGN.md from the [collection](https://github.com/VoltAgent/awesome-design-md) into a project.
+- **[stitch-skills](skills/universal/design/stitch-skills/SKILL.md)** from Google Labs / Stitch (@stitchbygoogle). Pack guide for the Stitch MCP skills. Source: [Chain list](https://x.com/achxvi/status/2129274613687320960). Official install: `npx skills add google-labs-code/stitch-skills --skill '*'`.
+
+### Inspiration, collections, and tools
+
+- **[ui-skills](skills/universal/design/ui-skills/SKILL.md)** by Julien Thibeaut (@Ibelick). Registry of design-engineer skills (wrapper). Source: [Chain list](https://x.com/achxvi/status/2129274613687320960). CLI: `npx ui-skills start`.
+- **[tweakcn](skills/universal/design/tweakcn/SKILL.md)** by Sahaj Jain (@jnsahaj). Visual theme editor for Tailwind and shadcn/ui (wrapper; upstream Apache-2.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Use [tweakcn.com](https://tweakcn.com).
+- **[m3e-canvas](skills/universal/design/m3e-canvas/SKILL.md)** by inori (@lnkiai). Browser sketchpad for Material 3 Expressive screens, with prompt export and MCP (wrapper; upstream MIT). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). App: [lnkiai.github.io/m3e-canvas](https://lnkiai.github.io/m3e-canvas/). MCP: `npx -y m3e-canvas@latest setup`.
+- **[penpot](skills/universal/design/penpot/SKILL.md)** by Penpot. Open-source design platform (wrapper; upstream MPL-2.0). Source: [X post](https://x.com/RoundtableSpace/status/2129240630446772710). Hosted app: [design.penpot.app](https://design.penpot.app). MCP: [help.penpot.app/mcp](https://help.penpot.app/mcp/).
+- **[ai-image-video-prompting](skills/universal/design/ai-image-video-prompting/SKILL.md)**. Directed prompts for Nano Banana / Gemini image models and Veo. Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+- **[modern-web-guidance](skills/universal/frontend/modern-web-guidance/SKILL.md)**. Retrieve Chrome modern web best practices before writing UI code. Source: [Synapse366 post](https://x.com/Synapse366/status/2128794614400159747).
+
+### Agent-specific frontend design
+
+- **[claude-frontend-design](skills/claude-code/frontend/claude-frontend-design/SKILL.md)** for Claude Code.
+- **[cursor-frontend-design](skills/cursor/frontend/cursor-frontend-design/SKILL.md)** for Cursor.
+- **[opencode-frontend-design](skills/opencode/frontend/opencode-frontend-design/SKILL.md)** for OpenCode.
 
 ### Design skills tier list (curated by Chain)
 
-These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/achxvi/status/2129274613687320960) as skills that help agents avoid shipping the same AI-looking page. One-line blurbs below match the attached tier-list graphic.
+These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/achxvi/status/2129274613687320960) as skills that help agents avoid shipping the same AI-looking page. One-line blurbs below match the attached tier-list graphic. Impeccable, UI UX Pro Max, and Taste Skill also appear in 0xMarioNawfal's [UI/UX repo list](https://x.com/RoundtableSpace/status/2129240630446772710).
 
 **S tier**
 
@@ -209,15 +256,6 @@ These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/a
 6. **Stitch Skills** from Google Labs / Stitch (@stitchbygoogle), "skills for the Stitch MCP server." [extract-design-md](skills/universal/design/extract-design-md/SKILL.md) and [enhance-prompt](skills/universal/design/enhance-prompt/SKILL.md) were already vendored (Apache-2.0). Pack wrapper for the rest: [stitch-skills](skills/universal/design/stitch-skills/SKILL.md). Official install: `npx skills add google-labs-code/stitch-skills --skill '*'`.
 7. **UI Skills** by Julien Thibeaut (@Ibelick), "a registry of design engineer skills." Wrapper (the upstream repo is a registry site) at [ui-skills](skills/universal/design/ui-skills/SKILL.md). CLI: `npx ui-skills start`.
 8. **Interface Design** by Damola Akinleye (@Dammyjay93), "consistent UI with memory." Vendored (MIT) at [interface-design](skills/universal/design/interface-design/SKILL.md). Official install: `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design`.
-
-### Agent-Specific
-
-| Skill | Agent | Description |
-|-------|-------|-------------|
-| **claude-frontend-design** | Claude Code | Claude-specific design rules |
-| **cursor-frontend-design** | Cursor | Cursor-specific design rules |
-| **hermes-voice-bridge** | Hermes | ElevenLabs → Hermes bridge |
-| **opencode-frontend-design** | OpenCode | OpenCode-specific design rules |
 
 ## Sync Strategy (3 Computers)
 

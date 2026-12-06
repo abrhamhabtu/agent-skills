@@ -1,0 +1,24 @@
+{
+  "name": "universal-huashu-design",
+  "version": "1.0.0",
+  "description": "Install guide for Huashu Design, an HTML-native prototype and design skill by Hua Shu (\u82b1\u53d4)",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/alchaincyf/huashu-design",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "upstream_author": "Hua Shu (\u82b1\u53d4, @alchaincyf)",
+  "tags": [
+    "design",
+    "prototypes",
+    "frontend",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

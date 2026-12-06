@@ -1,0 +1,25 @@
+{
+  "name": "universal-tweakcn",
+  "version": "1.0.0",
+  "description": "Guide to tweakcn, a visual theme editor for Tailwind CSS and shadcn/ui, by Sahaj Jain",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/jnsahaj/tweakcn",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "upstream_author": "Sahaj Jain (@jnsahaj)",
+  "upstream_license": "Apache-2.0",
+  "tags": [
+    "design",
+    "shadcn",
+    "theme",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

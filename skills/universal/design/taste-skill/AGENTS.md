@@ -9,3 +9,5 @@ Requires Node 22+ and Chrome, Edge, or Chromium. Optional: ffmpeg.
 Included from a design-skills tier list curated by Chain (@achxvi): https://x.com/achxvi/status/2129274613687320960
 
 Related: [impeccable](../impeccable/SKILL.md), [design-md](../design-md/SKILL.md), [gemini-frontend-design](../gemini-frontend-design/SKILL.md).
+
+Also listed in 0xMarioNawfal's UI/UX repo list (@RoundtableSpace): [https://x.com/RoundtableSpace/status/2129240630446772710](https://x.com/RoundtableSpace/status/2129240630446772710)

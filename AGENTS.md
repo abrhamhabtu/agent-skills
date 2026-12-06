@@ -18,7 +18,7 @@ Each skill folder contains:
 
 ## Categories
 
-- **design**: DESIGN.md, visual identity, UI prompting, image and video prompts, critique and polish, animation review, Stitch, design-engineer registries, scroll-driven sites
+- **design**: DESIGN.md, visual identity, UI prompting, image and video prompts, critique and polish, animation review, Stitch, design-engineer registries, scroll-driven sites, theme editors, and design-tool guides
 - **frontend**: React, Next.js, Tailwind, UI/UX, modern web guidance, accessibility debugging
 - **backend**: APIs, databases, auth, serverless
 - **devops**: CI/CD, Docker, cloud, infra

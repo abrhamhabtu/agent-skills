@@ -1,0 +1,23 @@
+{
+  "name": "unslop",
+  "version": "1.0.0",
+  "description": "Turn vibecoded, AI-looking UI into a designed interface (Damir Sokolovsky)",
+  "author": "Damir Sokolovsky (@heydamir)",
+  "license": "CC-BY-4.0",
+  "source": "https://github.com/heydamir/unslop",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "tags": [
+    "design",
+    "frontend",
+    "anti-slop",
+    "review"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}

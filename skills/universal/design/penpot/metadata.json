@@ -1,0 +1,25 @@
+{
+  "name": "universal-penpot",
+  "version": "1.0.0",
+  "description": "Guide to Penpot, the open-source design platform, and its official MCP server",
+  "author": "abrhamhabtu",
+  "license": "MIT",
+  "source": "https://github.com/penpot/penpot",
+  "source_post": "https://x.com/RoundtableSpace/status/2129240630446772710",
+  "upstream_author": "Penpot",
+  "upstream_license": "MPL-2.0",
+  "tags": [
+    "design",
+    "design-tool",
+    "mcp",
+    "wrapper"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "design"
+}
