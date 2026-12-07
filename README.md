@@ -84,6 +84,8 @@ agent-skills/
 │   │   │   ├── agent-orchestration/
 │   │   │   ├── voice-agent-integration/
 │   │   │   ├── agent-text-to-code-audit/
+│   │   │   ├── mvp-finish-orchestrator/
+│   │   │   ├── mattpocock-wayfinder/
 │   │   │   └── ...
 │   │   ├── productivity/
 │   │   │   ├── git-workflows/
@@ -194,6 +196,9 @@ Conditions that trigger this skill.
 | **fixing-metadata** | seo-aeo | Audit and fix page titles, social previews, and share cards (Ibelick, vendored) |
 | **UI/UX skills** | design / frontend | Listed in the [UI/UX Skills](#uiux-skills) section below, each in its own folder |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
+| **mvp-finish-orchestrator** | ai-agents | Orchestrator prompt to drive an MVP to a production-ready finish, by Alex Hansen (@hvnsen). Source: [X post](https://x.com/hvnsen/status/2129759441969086741) |
+| **mattpocock-wayfinder** | ai-agents | Plan a large effort as decision tickets (vendored from Matt Pocock, MIT). Named in [Alex Hansen's post](https://x.com/hvnsen/status/2129759441969086741) |
+| **mattpocock-grill-with-docs** | ai-agents | Stress-test a plan against project docs (already in the repo, Matt Pocock). Also named in [Alex Hansen's post](https://x.com/hvnsen/status/2129759441969086741) |
 
 ### Agent-Specific
 

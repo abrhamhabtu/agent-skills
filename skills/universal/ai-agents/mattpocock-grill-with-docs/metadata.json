@@ -4,6 +4,12 @@
   "description": "Grilling session that builds shared language (CONTEXT.md) and documents decisions in ADRs",
   "author": "mattpocock",
   "source": "https://github.com/mattpocock/skills",
-  "tags": ["mattpocock", "agent-engineering"],
-  "agents": ["universal"]
+  "tags": [
+    "mattpocock",
+    "agent-engineering"
+  ],
+  "agents": [
+    "universal"
+  ],
+  "source_post": "https://x.com/hvnsen/status/2129759441969086741"
 }

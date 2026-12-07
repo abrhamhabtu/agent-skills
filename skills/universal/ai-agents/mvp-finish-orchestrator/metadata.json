@@ -1,0 +1,23 @@
+{
+  "name": "universal-mvp-finish-orchestrator",
+  "version": "1.0.0",
+  "description": "Orchestrator prompt from Alex Hansen (@hvnsen) for driving an MVP to a polished, production-ready finish",
+  "author": "Alex Hansen (@hvnsen)",
+  "license": "MIT",
+  "source": "https://x.com/hvnsen/status/2129759441969086741",
+  "source_post": "https://x.com/hvnsen/status/2129759441969086741",
+  "tags": [
+    "agents",
+    "orchestration",
+    "mvp",
+    "prompt"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "ai-agents"
+}

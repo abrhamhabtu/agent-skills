@@ -22,7 +22,7 @@ Each skill folder contains:
 - **frontend**: React, Next.js, Tailwind, UI/UX, modern web guidance, accessibility debugging and fixes
 - **backend**: APIs, databases, auth, serverless
 - **devops**: CI/CD, Docker, cloud, infra
-- **ai-agents**: Agent engineering, prompts, orchestration, agent-text-to-code audits
+- **ai-agents**: Agent engineering, prompts, orchestration, agent-text-to-code audits, MVP finish orchestrator, Matt Pocock wayfinder
 - **productivity**: Workflows, automation, tooling
 - **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content, page metadata
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory

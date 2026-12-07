@@ -54,7 +54,8 @@
         "ui-skills-root",
         "fixing-motion-performance",
         "fixing-accessibility",
-        "fixing-metadata"
+        "fixing-metadata",
+        "universal-mvp-finish-orchestrator"
       ]
     },
     {
@@ -127,7 +128,8 @@
         "mattpocock-git-guardrails-claude-code",
         "mattpocock-migrate-to-shoehorn",
         "mattpocock-scaffold-exercises",
-        "mattpocock-setup-pre-commit"
+        "mattpocock-setup-pre-commit",
+        "mattpocock-wayfinder"
       ]
     },
     {
