@@ -99,9 +99,11 @@ agent-skills/
 │   │   │   ├── borrowed-authority-seo/
 │   │   │   ├── aeo-site-implementation/
 │   │   │   └── fixing-metadata/
-│   │   └── security/
-│   │       ├── security-hardening/
-│   │       └── pqc-audit/
+│   │   ├── security/
+│   │   │   ├── security-hardening/
+│   │   │   └── pqc-audit/
+│   │   └── trading/
+│   │       └── awesome-claude-trading/
 │   │
 │   ├── claude-code/        # Claude Code specific
 │   │   └── frontend/
@@ -196,6 +198,7 @@ Conditions that trigger this skill.
 | **fixing-metadata** | seo-aeo | Audit and fix page titles, social previews, and share cards (Ibelick, vendored) |
 | **UI/UX skills** | design / frontend | Listed in the [UI/UX Skills](#uiux-skills) section below, each in its own folder |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
+| **awesome-claude-trading** | trading | Educational quant trading course and toolkit by Venus (@RitOnchain). Source: [X post](https://x.com/ritonchain/status/2130323409792094548) |
 | **mvp-finish-orchestrator** | ai-agents | Orchestrator prompt to drive an MVP to a production-ready finish, by Alex Hansen (@hvnsen). Source: [X post](https://x.com/hvnsen/status/2129759441969086741) |
 | **mattpocock-wayfinder** | ai-agents | Plan a large effort as decision tickets (vendored from Matt Pocock, MIT). Named in [Alex Hansen's post](https://x.com/hvnsen/status/2129759441969086741) |
 | **mattpocock-grill-with-docs** | ai-agents | Stress-test a plan against project docs (already in the repo, Matt Pocock). Also named in [Alex Hansen's post](https://x.com/hvnsen/status/2129759441969086741) |
@@ -290,6 +293,15 @@ These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/a
 6. **Stitch Skills** from Google Labs / Stitch (@stitchbygoogle), "skills for the Stitch MCP server." [extract-design-md](skills/universal/design/extract-design-md/SKILL.md) and [enhance-prompt](skills/universal/design/enhance-prompt/SKILL.md) were already vendored (Apache-2.0). Pack wrapper for the rest: [stitch-skills](skills/universal/design/stitch-skills/SKILL.md). Official install: `npx skills add google-labs-code/stitch-skills --skill '*'`.
 7. **UI Skills** by Julien Thibeaut (@Ibelick), "a registry of design engineer skills." Wrapper (the upstream repo is a registry site) at [ui-skills](skills/universal/design/ui-skills/SKILL.md). CLI: `npx ui-skills start`.
 8. **Interface Design** by Damola Akinleye (@Dammyjay93), "consistent UI with memory." Vendored (MIT) at [interface-design](skills/universal/design/interface-design/SKILL.md). Official install: `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design`.
+
+
+## Trading Skills
+
+Trading and quant skills, each in its own folder under `skills/universal/trading/`. Educational only. Not financial advice. Paper-trade first.
+
+### Courses and research toolkits
+
+- **[awesome-claude-trading](skills/universal/trading/awesome-claude-trading/SKILL.md)** by Venus (@RitOnchain). Free course and toolkit for systematic and quantitative trading with Claude: learning map, strategy library, runnable backtests, Claude commands, and paper-trading guardrails. Vendored backup (code MIT, written content CC BY 4.0) pinned at commit `faf7e8bfe4d1cec093550bc19213cd0adef1e038`. Source: [X post](https://x.com/ritonchain/status/2130323409792094548).
 
 ## Sync Strategy (3 Computers)
 

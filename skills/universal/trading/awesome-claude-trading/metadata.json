@@ -1,0 +1,27 @@
+{
+  "name": "universal-awesome-claude-trading",
+  "version": "1.0.0",
+  "description": "Educational quant trading course and toolkit for Claude, vendored from Venus (@RitOnchain). Paper-trade first. Not financial advice.",
+  "author": "Venus (@RitOnchain)",
+  "license": "MIT AND CC-BY-4.0",
+  "source": "https://github.com/RitOnchain/awesome-claude-trading",
+  "source_commit": "faf7e8bfe4d1cec093550bc19213cd0adef1e038",
+  "source_pinned": "https://github.com/RitOnchain/awesome-claude-trading/tree/faf7e8bfe4d1cec093550bc19213cd0adef1e038",
+  "source_post": "https://x.com/ritonchain/status/2130323409792094548",
+  "captured": "2026-12-08",
+  "tags": [
+    "trading",
+    "quant",
+    "backtesting",
+    "paper-trading",
+    "claude"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "trading"
+}

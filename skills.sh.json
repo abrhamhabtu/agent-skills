@@ -138,6 +138,13 @@
       "skills": [
         "last30days"
       ]
+    },
+    {
+      "title": "Trading",
+      "description": "Educational trading and quant skills. Paper-trade first. Not financial advice.",
+      "skills": [
+        "universal-awesome-claude-trading"
+      ]
     }
   ]
 }

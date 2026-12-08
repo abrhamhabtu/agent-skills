@@ -26,6 +26,7 @@ Each skill folder contains:
 - **productivity**: Workflows, automation, tooling
 - **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content, page metadata
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory
+- **trading**: Educational quant and systematic trading, backtests, paper-trading guardrails
 
 ## Contributing
 
