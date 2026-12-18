@@ -98,7 +98,8 @@ agent-skills/
 │   │   │   ├── local-seo-launch-playbook/
 │   │   │   ├── borrowed-authority-seo/
 │   │   │   ├── aeo-site-implementation/
-│   │   │   └── fixing-metadata/
+│   │   │   ├── fixing-metadata/
+│   │   │   └── seo-anti-ban-publishing-gate/
 │   │   ├── security/
 │   │   │   ├── security-hardening/
 │   │   │   └── pqc-audit/
@@ -196,6 +197,7 @@ Conditions that trigger this skill.
 | **borrowed-authority-seo** | seo-aeo | Draft off-site borrowed-authority content for the owner to post |
 | **aeo-site-implementation** | seo-aeo | On-site SEO and AEO (titles, schema, llms.txt) shipped as a pull request |
 | **fixing-metadata** | seo-aeo | Audit and fix page titles, social previews, and share cards (Ibelick, vendored) |
+| **CRITICAL: SEO Anti-Ban Publishing Gate** | seo-aeo | Pre-publish gate against Google spam penalties: velocity ramp, fact checks, AI slop and duplicate checks, recovery playbook. Inspired by [Ryan Darani's reel](https://www.instagram.com/reel/DhD03hGBFei/) |
 | **UI/UX skills** | design / frontend | Listed in the [UI/UX Skills](#uiux-skills) section below, each in its own folder |
 | **agent-text-to-code-audit** | ai-agents | Replace agent-facing prose with types, lints, and tests, then eval |
 | **awesome-claude-trading** | trading | Educational quant trading course and toolkit by Venus (@RitOnchain). Source: [X post](https://x.com/ritonchain/status/2130323409792094548) |
@@ -294,6 +296,24 @@ These eight skills were listed by Chain (@achxvi) in [this post](https://x.com/a
 7. **UI Skills** by Julien Thibeaut (@Ibelick), "a registry of design engineer skills." Wrapper (the upstream repo is a registry site) at [ui-skills](skills/universal/design/ui-skills/SKILL.md). CLI: `npx ui-skills start`.
 8. **Interface Design** by Damola Akinleye (@Dammyjay93), "consistent UI with memory." Vendored (MIT) at [interface-design](skills/universal/design/interface-design/SKILL.md). Official install: `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design`.
 
+
+## SEO and AEO Skills
+
+SEO, AEO, and site performance skills, each in its own folder under `skills/universal/seo-aeo/`.
+
+### Critical gate: run before launch or publishing
+
+- **[CRITICAL: SEO Anti-Ban Publishing Gate](skills/universal/seo-aeo/seo-anti-ban-publishing-gate/SKILL.md)**. Hard gate to run before launching a website, publishing AI-assisted blog posts, or scaling programmatic SEO pages. Covers hard-stop triggers, a publishing velocity ramp by domain age, a 5-layer audit (facts and citations, velocity and indexation, AI slop and information gain, programmatic SEO and launch architecture, Search Console tripwires and recovery), a 0-100 scorecard, and a zero-dependency audit script. Inspired by Ryan Darani (@ryandoesaiseo). Source: [Instagram reel](https://www.instagram.com/reel/DhD03hGBFei/). Backup: [BACKUP.md](skills/universal/seo-aeo/seo-anti-ban-publishing-gate/BACKUP.md).
+
+### Launch, on-site, and performance
+
+- [local-seo-launch-playbook](skills/universal/seo-aeo/local-seo-launch-playbook/SKILL.md): phased local SEO and AEO checklist before, on, and after launch.
+- [aeo-site-implementation](skills/universal/seo-aeo/aeo-site-implementation/SKILL.md): on-site SEO and AEO shipped as a pull request.
+- [core-web-vitals](skills/universal/seo-aeo/core-web-vitals/SKILL.md): LCP, INP, and CLS fixes.
+- [borrowed-authority-seo](skills/universal/seo-aeo/borrowed-authority-seo/SKILL.md): off-site borrowed-authority content drafts.
+- [marketing-reel-to-plan](skills/universal/seo-aeo/marketing-reel-to-plan/SKILL.md): turn a marketing or SEO reel into playbook notes.
+- [fixing-metadata](skills/universal/seo-aeo/fixing-metadata/SKILL.md): page titles, social previews, and share cards (Ibelick, vendored).
+- [seo-skills](skills/universal/seo-aeo/seo-skills/SKILL.md): SEO and copywriting skill pack.
 
 ## Trading Skills
 

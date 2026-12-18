@@ -1,0 +1,37 @@
+{
+  "name": "universal-seo-anti-ban-publishing-gate",
+  "version": "1.0.0",
+  "description": "CRITICAL gate before launching sites or publishing AI-assisted or programmatic SEO pages: blocks publishing bursts, fabricated facts, AI slop, doorway duplicates, and scaling while pages stay unindexed. Includes audit script.",
+  "author": "abrhamhabtu",
+  "inspired_by": "Ryan Darani (@ryandoesaiseo)",
+  "license": "MIT",
+  "source": "https://www.instagram.com/reel/DhD03hGBFei/",
+  "source_post": "https://www.instagram.com/reel/DhD03hGBFei/",
+  "source_platform": "instagram",
+  "source_uploaded": "2026-12-17",
+  "captured": "2026-12-18",
+  "origin": "original skill based on the source reel plus Google Search Central guidance",
+  "backup": "BACKUP.md",
+  "references": "references/google-spam-policy-and-research.md",
+  "scripts": [
+    "scripts/audit_content_gate.py"
+  ],
+  "tags": [
+    "seo",
+    "aeo",
+    "ai-content",
+    "scaled-content-abuse",
+    "publishing-velocity",
+    "programmatic-seo",
+    "content-audit",
+    "critical"
+  ],
+  "agents": [
+    "universal",
+    "claude-code",
+    "cursor",
+    "hermes",
+    "opencode"
+  ],
+  "category": "seo-aeo"
+}

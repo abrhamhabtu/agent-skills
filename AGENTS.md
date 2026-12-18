@@ -24,7 +24,7 @@ Each skill folder contains:
 - **devops**: CI/CD, Docker, cloud, infra
 - **ai-agents**: Agent engineering, prompts, orchestration, agent-text-to-code audits, MVP finish orchestrator, Matt Pocock wayfinder
 - **productivity**: Workflows, automation, tooling
-- **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content, page metadata
+- **seo-aeo**: SEO, AEO, Core Web Vitals, local launch playbooks, off-site content, page metadata, CRITICAL SEO anti-ban publishing gate (run before launches and AI content publishing)
 - **security**: Auth, secrets, audit patterns, post-quantum crypto inventory
 - **trading**: Educational quant and systematic trading, backtests, paper-trading guardrails
 
